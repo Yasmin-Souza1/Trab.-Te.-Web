@@ -1,0 +1,45 @@
+body{
+    margin: 0px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculadora{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: green;
+}
+
+.caixas{
+    display: flex;
+    flex-direction:row;
+    gap: 2px;
+}
+
+.caixas input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border-color: green
+}
+
+#operador {
+    width: 70px;   
+}
+
+.calculadora button{
+    width: 100%;
+    padding: 5px;
+    border-radius: 20px;
+    color: white;
+    background-color: green;
+}
+
+#resultado {
+    margin: 0;
+    font-size: 18px;
+    color:black
+}

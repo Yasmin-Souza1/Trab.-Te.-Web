@@ -1,0 +1,70 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.termo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.termo h1{
+    margin: 0px;
+    color: purple;
+}
+
+#tabuleiro {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.linha {
+    display: flex;
+    gap: 5px;
+}
+
+.letra {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.certa{
+    background-color: green;
+    border-color: black;
+    color: black;
+}
+
+.lugar-errado{
+    background-color: yellow;
+    border-color: black;
+    color: black;
+}
+
+.errada{
+    background-color: red;
+    border-color: black;
+    color: black;
+}
+
+.controles input{
+    border-radius: 15px;
+    padding: 6px;
+    border-color: purple;
+}
+
+.controles button{
+    padding: 6px;
+    border-radius: 15px;
+    background-color: purple;
+    color: white;
+}

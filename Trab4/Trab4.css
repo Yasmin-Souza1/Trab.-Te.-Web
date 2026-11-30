@@ -1,0 +1,38 @@
+body{
+    margin:0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.jogo{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.jogo h1{
+    margin: 0px;
+    margin-top: 20px;
+    color: deepskyblue;
+}
+
+.jogo p{
+    margin: 0;
+    text-align: center;
+    color: deepskyblue;
+}
+
+.jogo input{
+    border-radius: 15px;
+    padding: 8px;
+    border-color: deepskyblue;
+}
+
+.jogo button{
+    padding: 5px;
+    border-radius: 15px;
+    color: white;
+    background-color: deepskyblue;
+}
