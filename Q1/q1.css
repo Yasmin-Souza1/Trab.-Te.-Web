@@ -1,0 +1,59 @@
+body {
+  background-color: whitesmoke;
+  color: black;
+  margin: 0;
+  padding: 24px;
+}
+
+h1,
+.quadro h3 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.quadro {
+  max-width: 760px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px silver;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid gainsboro;
+  text-align: center;
+}
+
+thead th {
+  background-color: darkslategray;
+  color: white;
+  font-weight: 600;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  text-align: left;
+}
+
+td:nth-child(2) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: aliceblue;
+}
+
+tbody tr:hover {
+  background-color: lavender;
+}

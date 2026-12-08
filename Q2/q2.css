@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: cornsilk;
+  color: darkslategray;
+}
+
+.topo {
+  background-color: darkolivegreen;
+  color: white;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.topo h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.topo p {
+  margin: 0;
+  color: honeydew;
+  font-size: 1rem;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.grade-animais {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card-animal {
+  background-color: white;
+  border: 1px solid wheat;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 14px gainsboro;
+}
+
+.card-animal:hover {
+  box-shadow: 0 10px 20px silver;
+}
+
+.foto-container {
+  position: relative;
+  width: 100%;
+  height: 210px;
+  background-color: seashell;
+}
+
+.foto-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.especie-cachorro {
+  background-color: chocolate;
+}
+
+.especie-gato {
+  background-color: teal;
+}
+
+.especie-coelho {
+  background-color: orchid;
+}
+
+.credito-foto {
+  margin: 0;
+  padding: 6px 14px;
+  font-size: 0.75rem;
+  color: dimgray;
+  background-color: floralwhite;
+  border-bottom: 1px solid linen;
+}
+
+.conteudo-card {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.conteudo-card h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: black;
+}
+
+.raca {
+  margin: 0;
+  font-size: 0.92rem;
+  color: sienna;
+  font-weight: bold;
+}
+
+.tags-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-info {
+  background-color: oldlace;
+  color: saddlebrown;
+  border: 1px solid burlywood;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: bold;
+}
+
+.descricao {
+  margin: 2px 0;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: dimgray;
+}
+
+.tags-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.disponivel {
+  background-color: honeydew;
+  color: forestgreen;
+  border: 1px solid darkseagreen;
+}
+
+.vacinado {
+  background-color: azure;
+  color: steelblue;
+  border: 1px solid lightskyblue;
+}
+
+.adotado {
+  background-color: gainsboro;
+  color: dimgray;
+  border: 1px solid silver;
+}
+
+.btn-adotar {
+  margin-top: 8px;
+  width: 100%;
+  padding: 11px 14px;
+  border: none;
+  border-radius: 10px;
+  background-color: seagreen;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-adotar:hover:not(:disabled) {
+  background-color: darkgreen;
+}
+
+.btn-adotar:disabled {
+  background-color: gainsboro;
+  color: gray;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .grade-animais {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grade-animais {
+    grid-template-columns: 1fr;
+  }
+}
